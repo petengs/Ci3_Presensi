@@ -1,71 +1,42 @@
-###################
-What is CodeIgniter
-###################
+# 🎓 Sistem Presensi Mahasiswa & Dosen (CodeIgniter 3)
 
-CodeIgniter is an Application Development Framework - a toolkit - for people
-who build web sites using PHP. Its goal is to enable you to develop projects
-much faster than you could if you were writing code from scratch, by providing
-a rich set of libraries for commonly needed tasks, as well as a simple
-interface and logical structure to access these libraries. CodeIgniter lets
-you creatively focus on your project by minimizing the amount of code needed
-for a given task.
+Aplikasi web presensi berbasis **CodeIgniter 3** dan **MySQL** dengan role **Mahasiswa** dan **Dosen**.  
+Didesain dengan tampilan modern (Bootstrap 5) dan fitur keamanan berbasis session & role.
 
-*******************
-Release Information
-*******************
+---
 
-This repo contains in-development code for future releases. To download the
-latest stable release please visit the `CodeIgniter Downloads
-<https://codeigniter.com/download>`_ page.
+## ✨ Fitur
 
-**************************
-Changelog and New Features
-**************************
+### 👨‍🎓 Mahasiswa
+- Login & Register akun mahasiswa.
+- Input kode presensi dengan validasi:
+  - Kode salah → notifikasi error.
+  - Kode expired → notifikasi error.
+  - Sudah presensi → notifikasi error.
+  - Berhasil → notifikasi sukses dengan nama & jam presensi.
+- Riwayat presensi dalam tabel.
+- Logout.
 
-You can find a list of all changes for each release in the `user
-guide change log <https://github.com/bcit-ci/CodeIgniter/blob/develop/user_guide_src/source/changelog.rst>`_.
+### 👨‍🏫 Dosen
+- Login & Register akun dosen.
+- Dashboard untuk membuat sesi presensi (kode unik berlaku 20 menit).
+- Tabel daftar sesi presensi.
+- Detail sesi → daftar mahasiswa yang sudah presensi.
+- Hapus sesi presensi.
+- Logout.
 
-*******************
-Server Requirements
-*******************
+### 🎨 UI/UX
+- Tampilan modern dengan **Bootstrap 5**.
+- Layout konsisten (header, footer, navbar).
+- Alert notifikasi (success/error).
+- Table responsive & styled.
 
-PHP version 5.6 or newer is recommended.
+---
 
-It should work on 5.3.7 as well, but we strongly advise you NOT to run
-such old versions of PHP, because of potential security and performance
-issues, as well as missing features.
+## 🛠️ Teknologi
+- **Backend:** CodeIgniter 3 (PHP)
+- **Database:** MySQL
+- **Frontend:** Bootstrap 5
+- **Server:** Apache (Laragon/XAMPP)
 
-************
-Installation
-************
-
-Please see the `installation section <https://codeigniter.com/userguide3/installation/index.html>`_
-of the CodeIgniter User Guide.
-
-*******
-License
-*******
-
-Please see the `license
-agreement <https://github.com/bcit-ci/CodeIgniter/blob/develop/user_guide_src/source/license.rst>`_.
-
-*********
-Resources
-*********
-
--  `User Guide <https://codeigniter.com/docs>`_
--  `Contributing Guide <https://github.com/bcit-ci/CodeIgniter/blob/develop/contributing.md>`_
--  `Language File Translations <https://github.com/bcit-ci/codeigniter3-translations>`_
--  `Community Forums <http://forum.codeigniter.com/>`_
--  `Community Wiki <https://github.com/bcit-ci/CodeIgniter/wiki>`_
--  `Community Slack Channel <https://codeigniterchat.slack.com>`_
-
-Report security issues to our `Security Panel <mailto:security@codeigniter.com>`_
-or via our `page on HackerOne <https://hackerone.com/codeigniter>`_, thank you.
-
-***************
-Acknowledgement
-***************
-
-The CodeIgniter team would like to thank EllisLab, all the
-contributors to the CodeIgniter project and you, the CodeIgniter user.
+---
